@@ -1,0 +1,72 @@
+/* App Container */
+.App {
+  text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to right, #f8f9fa, #e9ecef);
+  min-height: 100vh;
+  padding-bottom: 40px;
+}
+
+/* Navbar Styling */
+.navbar {
+  backdrop-filter: blur(8px);
+  background-color: rgba(33, 37, 41, 0.85);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Stepper Container with Glassmorphism */
+.stepper-container {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  margin-top: 20px;
+}
+
+/* Recipe Card Styling */
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+}
+
+/* Image Preview */
+.card-img-top {
+  height: 200px;
+  object-fit: cover;
+}
+
+/* Buttons */
+.btn {
+  border-radius: 8px;
+}
+
+.btn-outline-primary:hover,
+.btn-outline-success:hover,
+.btn-warning:hover,
+.btn-danger:hover {
+  transform: scale(1.05);
+}
+
+/* Toast Container Overrides */
+.Toastify__toast {
+  border-radius: 8px;
+  font-weight: 500;
+}
+
+/* Responsive Layout */
+@media (max-width: 768px) {
+  .card-img-top {
+    height: 150px;
+  }
+
+  .stepper-container {
+    padding: 15px;
+  }
+}

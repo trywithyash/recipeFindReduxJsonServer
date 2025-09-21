@@ -1,0 +1,48 @@
+{
+  "recipes": [
+    {
+      "id": "1",
+      "name": "Paneer Tikka",
+      "ingredients": [
+        "Paneer",
+        "Spices"
+      ],
+      "instructions": "Grill it well."
+    },
+    {
+      "id": "2",
+      "name": "Chicken Curry",
+      "ingredients": [
+        "Chicken",
+        "Curry Powder"
+      ],
+      "instructions": "Cook in a pot."
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "username": "admin",
+      "password": "password",
+      "role": "admin"
+    },
+    {
+      "id": "2",
+      "username": "user1",
+      "password": "password",
+      "role": "user"
+    },
+    {
+      "id": "3",
+      "username": "user2",
+      "password": "password",
+      "role": "user"
+    },
+    {
+      "id": "0453",
+      "username": "yash",
+      "password": "pass",
+      "role": "user"
+    }
+  ]
+}
