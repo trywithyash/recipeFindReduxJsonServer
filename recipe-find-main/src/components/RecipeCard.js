@@ -4,6 +4,9 @@ import sampleImage from '../assets/sample.jpg';
 import { useDispatch, useSelector } from 'react-redux';
 import { deleteRecipe } from '../redux/recipeSlice';
 import { toggleFavourite } from '../redux/userSlice';
+import { toast } from 'react-toastify';
+
+const RECIPES_API_URL = 'http://localhost:5000/recipes'; // Add API URL
 
 function RecipeCard({ recipe, isAdmin }) {
   const dispatch = useDispatch();
@@ -12,8 +15,25 @@ function RecipeCard({ recipe, isAdmin }) {
   const favourites = useSelector(state => state.user.favourites);
   const isFavourite = favourites.includes(recipe.id);
 
-  const handleDelete = () => {
-    dispatch(deleteRecipe(recipe.id));
+  const handleDelete = async () => { // Make the function asynchronous
+    try {
+      // Step 1: Make a DELETE request to the API
+      const response = await fetch(`${RECIPES_API_URL}/${recipe.id}`, {
+        method: 'DELETE',
+      });
+
+      if (!response.ok) {
+        throw new Error('Failed to delete recipe from the database.');
+      }
+      
+      // Step 2: If the API call is successful, dispatch the Redux action to update the UI
+      dispatch(deleteRecipe(recipe.id));
+      toast.success('Recipe deleted successfully!');
+
+    } catch (error) {
+      console.error("Error deleting recipe:", error);
+      toast.error('Failed to delete recipe. Please try again.');
+    }
   };
 
   const handleFavourite = () => {

@@ -2,21 +2,55 @@
   "recipes": [
     {
       "id": "1",
-      "name": "Paneer Tikka",
-      "ingredients": [
-        "Paneer",
-        "Spices"
+      "recipeName": "Paneer Tikka Masala",
+      "dishType": "Punjabi",
+      "image": "https://www.indianhealthyrecipes.com/wp-content/uploads/2022/04/paneer-tikka-masala.jpg",
+      "mainIngredient": "Paneer",
+      "secondaryIngredients": [
+        "yogurt",
+        "spices",
+        "onions"
       ],
-      "instructions": "Grill it well."
+      "cookingTime": "30",
+      "instructions": [
+        "Marinate the paneer.",
+        "Grill the paneer.",
+        "Prepare the sauce and serve."
+      ]
     },
     {
       "id": "2",
-      "name": "Chicken Curry",
-      "ingredients": [
-        "Chicken",
-        "Curry Powder"
+      "recipeName": "Vada Pav",
+      "dishType": "Maharashtrian",
+      "image": "https://cdn.loveandlemons.com/wp-content/uploads/2021/04/vada-pav.jpg",
+      "mainIngredient": "Potato",
+      "secondaryIngredients": [
+        "garlic",
+        "chili",
+        "coriander"
       ],
-      "instructions": "Cook in a pot."
+      "cookingTime": "20 mins",
+      "instructions": [
+        "Boil potatoes and mash.",
+        "Form into balls and fry.",
+        "Serve hot in a pav bun."
+      ]
+    },
+    {
+      "id": "d479",
+      "recipeName": "aaaaaa",
+      "dishType": "Maharashtrian",
+      "image": "data:image/jpeg;base64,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",
+      "mainIngredient": "sa",
+      "secondaryIngredients": [
+        "sd"
+      ],
+      "cookingTime": "3",
+      "instructions": [
+        "asc",
+        "asd",
+        "sf"
+      ]
     }
   ],
   "users": [
@@ -36,12 +70,6 @@
       "id": "3",
       "username": "user2",
       "password": "password",
-      "role": "user"
-    },
-    {
-      "id": "0453",
-      "username": "yash",
-      "password": "pass",
       "role": "user"
     }
   ]
